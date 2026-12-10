@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📦 wauploader
+<h1>📦 wauploader</h1>
 
 **Save pages to web.archive.org and upload files to archive.org items**
 
@@ -23,7 +23,7 @@ Batch-archiving CLI written in Go: Save Page Now 2 (SPN2) for page captures, IA-
 
 ---
 
-## 📑 Table of contents
+## 📑 Table of Contents
 
 - [⚡ Features](#-features)
 - [🚀 Quick start](#-quick-start)
@@ -38,6 +38,7 @@ Batch-archiving CLI written in Go: Save Page Now 2 (SPN2) for page captures, IA-
 - [🧪 Development](#-development)
 - [📦 Published with this tool](#-published-with-this-tool)
 - [📚 Research notes](#-research-notes)
+- [License](#license)
 
 ---
 
